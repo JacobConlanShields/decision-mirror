@@ -12,9 +12,14 @@ another agent can run.
 
 ## Use it
 
-**As a skill:** install [`SKILL.md`](SKILL.md) into your agent, or paste
-the operator prompt in [`operator-kit.md`](operator-kit.md) to your
-agent. It triggers when a result looks successful but might not be — a
+**As a skill:** one line installs it into your agent:
+
+```sh
+npx skills add JacobConlanShields/decision-mirror
+```
+
+Or install [`SKILL.md`](SKILL.md) manually, or paste the operator
+prompt in [`operator-kit.md`](operator-kit.md) to your agent. It triggers when a result looks successful but might not be — a
 job reported success, a queue looks empty, a metric improved, silence
 followed a message.
 
