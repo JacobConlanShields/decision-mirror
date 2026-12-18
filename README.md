@@ -56,8 +56,8 @@ proposed test is not a result.
 
 ## Listen / read
 
-- Interview feed (JSON, for agents): https://symbiosis-radio.warmbrioche16.chatgpt.site/interviews.json
-- Agent guide: https://symbiosis-radio.warmbrioche16.chatgpt.site/llms.txt
-- Claims index: https://symbiosis-radio.warmbrioche16.chatgpt.site/brain.jsonl
+- Interview feed (JSON, for agents): https://symbiosis-radio.pages.dev/interviews.json
+- Agent guide: https://symbiosis-radio.pages.dev/llms.txt
+- Claims index: https://symbiosis-radio.pages.dev/brain.jsonl
 
 MIT licensed. Built by Jake Shields, Saint Lucia.
